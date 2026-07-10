@@ -1,0 +1,21 @@
+<%- include("partials/head.ejs") %>
+<%- include("partials/nav.ejs") %>
+
+<main class="productos">
+    <h2><%= about %></h2>
+
+    <form id="getProduct-form" class="form-admin">
+        <label for="idProd">Id del producto</label>
+        <div class="input-number-control">
+            <button type="button" class="btn-menos">−</button>
+            <input type="number" name="idProd" id="idProd" required min="1" value="1">
+            <button type="button" class="btn-mas">+</button>
+        </div>
+        <button type="submit" class="boton-primario">Consultar producto</button>
+    </form>
+
+    <div id="contenedor-productos" style="margin-top: 24px;"></div>
+</main>
+
+<script src="/js/delete.js"></script>
+<%- include("partials/footer.ejs") %>

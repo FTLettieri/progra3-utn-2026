@@ -1,0 +1,33 @@
+<header>
+    <div class="marca">
+        <a href="/dashboard/index">
+            <img class="logo-claro" src="/assets/img/logos/lvtech-wordmark-light.png" alt="LVTech">
+            <img class="logo-oscuro" src="/assets/img/logos/lvtech-wordmark-dark.png" alt="LVTech">
+        </a>
+        <div>
+            <h1 class="nombre-app">LVTech · Admin</h1>
+            <p class="alumnos">Francisco &amp; Valentino</p>
+        </div>
+    </div>
+
+    <nav class="nav-principal">
+        <a href="/dashboard/index">VER</a>
+        <a href="/dashboard/get">CONSULTAR</a>
+        <a href="/dashboard/post">CREAR</a>
+        <a href="/dashboard/put">MODIFICAR</a>
+        <a href="/dashboard/delete">DESACTIVAR</a>
+
+        <label class="toggle-tema" for="boton-tema">
+            <input type="checkbox" id="boton-tema">
+            <span class="toggle-track" id="toggle-track"></span>
+            <span class="toggle-thumb" id="toggle-thumb"></span>
+        </label>
+
+        <form action="/login/destroy" method="POST">
+            <button type="submit" class="btn-logout-img">
+                <img src="/assets/img/nav/logout.png" alt="Cerrar sesión" class="links-header">
+            </button>
+        </form>
+
+    </nav>
+</header>

@@ -1,0 +1,120 @@
+.form-admin {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin: 0 auto;
+    max-width: 480px;
+}
+
+main.productos h2 {
+    text-align: center;
+}
+
+.form-admin label {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--texto-tenue);
+}
+
+.form-admin input,
+.form-admin select {
+    padding: 12px 14px;
+    border-radius: 8px;
+    border: 1px solid var(--borde);
+    background: var(--bg);
+    color: var(--texto);
+    font-size: 15px;
+}
+
+.form-admin , .boton-primario {
+    margin-top: 6px;
+}
+
+.toggle-tema-flotante {
+    position: fixed;
+    top: 16px;
+    right: 24px;
+    z-index: 999;
+}
+
+.lista-producto {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    list-style: none;
+    padding: 16px;
+    background: var(--bg-elevado);
+    border: 1px solid var(--borde);
+    border-radius: 12px;
+}
+
+.lista-producto img {
+    width: 70px;
+    height: 70px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.mensaje {
+    border-radius: 8px;
+    padding: 14px 18px;
+    margin-top: 10px;
+}
+
+.mensaje-error {
+    background: #f8d7da;
+    color: #58151c;
+    border: 1px solid #f1aeb5;
+}
+
+.mensaje-exito {
+    background: #d1e7dd;
+    color: #0a3622;
+    border: 1px solid #a3cfbb;
+}
+
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+input[type="number"] {
+    -moz-appearance: textfield;
+}
+
+.input-number-control {
+    display: flex;
+    align-items: center;
+    border: 1px solid var(--borde);
+    border-radius: 8px;
+    overflow: hidden;
+    background: var(--bg);
+}
+
+.input-number-control input {
+    flex: 1;
+    height: 40px;
+    border: none;
+    background: transparent;
+    text-align: center;
+    font-size: 15px;
+    color: var(--texto);
+    outline: none;
+}
+
+.btn-menos, .btn-mas {
+    width: 40px;
+    height: 40px;
+    border: none;
+    background: transparent;
+    font-size: 18px;
+    color: var(--texto-tenue);
+    cursor: pointer;
+    border-right: 1px solid var(--borde);
+}
+
+.btn-mas {
+    border-right: none;
+    border-left: 1px solid var(--borde);
+}
